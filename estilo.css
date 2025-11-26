@@ -1,0 +1,1001 @@
+/* FUENTES */
+@import url('https://fonts.google.com/specimen/Montserrat');
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', Negrita 700;
+    background-color: #111;
+    color: #fff;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.titulo {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.subtitulo {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    color: #ccc;
+}
+
+/* CONTAINER GRID FLEXIBLE */
+.container {
+    width: 90%;       /* se adapta al ancho del dispositivo */
+    max-width: 1200px; /* no se hace gigante en pantallas grandes */
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding-bottom: 40px;
+}
+
+/* BLOQUES */
+.bloque {
+    background-color: #2e2e2e;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 10px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.bloque:hover {
+    transform: translateY(-10px);
+}
+
+/* IMÁGENES RESPONSIVAS (si agregas imágenes dentro de los bloques) */
+.bloque img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+/* MEDIA QUERIES: ajustes por dispositivo */
+/* Tablets */
+@media (max-width: 768px) {
+    .titulo { font-size: 2.5rem; }
+    .subtitulo { font-size: 1.2rem; }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .titulo { font-size: 2rem; }
+    .subtitulo { font-size: 1rem; }
+    .bloque { padding: 30px 15px; }
+}
+
+
+
+
+
+
+
+
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', Negrita 700;
+ 
+background: radial-gradient(circle at center, #13c9c9 0%, #1b09e4 50%, #1e1d1d 100%);
+
+  text-align: center;
+  min-height: 50vh;
+}
+
+header {
+  background: rgba(94, 4, 138, 0.707);
+  padding: 5px;
+}
+
+nav a {
+  color: #e603fffe;
+  text-decoration: none;
+  margin:  50px;
+  font-weight: bold;
+  transition: color 0.5s;
+}
+
+nav a:hover, .activo {
+  color: #f3ff0b;
+}
+
+.hero {
+  margin-top: 50px;
+}
+
+
+footer {
+  background: rgba(113, 239, 10, 0.937);
+  padding: 15px;
+  position: fixed;
+  bottom: 0;
+  width: 10%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* FUENTES */
+@import url('https://fonts.google.com/specimen/Montserrat');
+
+
+
+/* TÍTULO PRINCIPAL NEÓN */
+.titulo-neon {
+    font-size: 4rem;
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 30px #00ffff, 0 0 40px #00ff00;
+    animation: parpadeoNeon 2s infinite alternate;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+@keyframes parpadeoNeon {
+    0% { text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff; }
+    50% { text-shadow: 0 0 25px #00ffff, 0 0 40px #00ff00, 0 0 50px #ff0000; }
+    100% { text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff; }
+}
+
+.subtitulo {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+
+/* GRID DE CUADRADOS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Tarjetas espaciales */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 15px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  transition: 0.4s;
+  box-shadow: 0 0 30px rgba(6, 207, 77, 0.4);
+}
+
+/* Efecto hover juvenil */
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  border-color: #0cd380;
+  box-shadow: 0 0 25px #09dab0;
+}
+
+/* Imagen dentro del cuadrado */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Título y texto */
+.card h3 {
+  margin-top: 10px;
+  font-size: 22px;
+  color: #10f163;
+  text-shadow: 0 0 5px #5edce2;
+}
+
+.card p {
+  font-size: 15px;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Contenedor principal */
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  margin: 50px auto;
+  gap: 50px;
+}
+
+/* Slider grande (Col-md-8) */
+.col-8 {
+  flex: 2;
+  background: #36ef1e;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.col-8 img {
+  width: 100%;
+  height: 380px;       /* Ajusta la altura aquí */
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.slider-title {
+  font-size: 32px;
+  color: white;
+  margin: 0 0 10px;
+}
+
+.slider-text {
+  color: white;
+  opacity: 0.9;
+}
+
+/* Columna de artículos (Col-md-4) */
+.col-4 {
+  flex: 1;
+}
+
+/* Cada artículo */
+.article {
+  background: #f50101;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  border: 15px solid #f98d00;   /* marco ajustable */
+}
+
+.article img {
+  width: 100%;
+  height: 160px;      /* Medida de imagen ajustable */
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.article h3 {
+  margin: 10px 0 5px;
+  color: white;
+}
+
+.article p {
+  color: white;
+  opacity: 0.9;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* FUENTES */
+@import url('https://fonts.google.com/specimen/Montserrat');
+
+
+
+/* TÍTULO Y SUBTÍTULO */
+.titulo-bento {
+    font-family: 'Montserrat',Cursiva ;
+    font-size: 3.5rem;
+    color: #1288b3;
+    text-align: center;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px #FFDD00, 0 0 20px #FF6F61;
+    animation: brilloTitulo 2s infinite alternate;
+}
+
+.subtitulo-bento {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* ANIMACIÓN TÍTULO */
+@keyframes brilloTitulo {
+    0% { text-shadow: 0 0 10px #FFDD00; }
+    50% { text-shadow: 0 0 25px #FF6F61, 0 0 40px #F7CAC9; }
+    100% { text-shadow: 0 0 10px #FFDD00; }
+}
+
+/* GRID ESTILO BENTO */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* BLOQUES */
+.bento-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.bento-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.5s;
+}
+
+.bento-item h2 {
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+
+.bento-item p {
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* HOVER */
+.bento-item:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 30px rgba(255,255,255,0.4);
+}
+
+.bento-item:hover img {
+    transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .titulo-bento { font-size: 2.8rem; }
+    .subtitulo-bento { font-size: 1.2rem; }
+    .bento-item img { height: 120px; }
+}
+
+@media (max-width: 480px) {
+    .titulo-bento { font-size: 2.2rem; }
+    .subtitulo-bento { font-size: 1rem; }
+    .bento-item img { height: 100px; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* FUENTES */
+@import url('https://fonts.google.com/specimen/Montserrat');
+
+
+
+/* HEADER */
+.titulo-dividida {
+    font-family: 'Montserrat', Cursiva;
+    font-size: 3rem;
+    text-align: center;
+    margin: 20px 0 10px;
+    color: #12c0e3;
+    text-shadow: 0 0 10px #3cf5ff, 0 0 20px #FFFF00;
+}
+
+.subtitulo-dividida {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* PANTALLA DIVIDIDA */
+.pantalla-dividida {
+    display: flex;
+    width: 100%;
+    height: 70vh;
+    flex-wrap: wrap; /* Para responsive en móviles */
+}
+
+.lado {
+    flex: 1 1 50%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: flex 0.5s ease;
+}
+
+.lado img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.contenido {
+    position: absolute;
+    color: #fff;
+    text-align: center;
+    z-index: 2;
+    padding: 20px;
+    background: rgba(0,0,0,0.4);
+    border-radius: 10px;
+    transition: transform 0.5s ease, background 0.5s ease;
+}
+
+.contenido h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.contenido p {
+    font-size: 1rem;
+}
+
+/* HOVER */
+.lado:hover {
+    flex: 1 1 60%;
+}
+
+.lado:hover img {
+    transform: scale(1.1);
+}
+
+.lado:hover .contenido {
+    background: rgba(0,0,0,0.6);
+    transform: translateY(-10px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .pantalla-dividida {
+        flex-direction: column;
+        height: auto;
+    }
+    .lado {
+        flex: 1 1 100%;
+        height: 50vh;
+    }
+    .contenido h2 { font-size: 1.5rem; }
+    .contenido p { font-size: 0.9rem; }
+}
+
+@media (max-width: 480px) {
+    .titulo-dividida { font-size: 2rem; }
+    .subtitulo-dividida { font-size: 1rem; }
+    .contenido h2 { font-size: 1.2rem; }
+    .contenido p { font-size: 0.8rem; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* FUENTES */
+@import url('https://fonts.google.com/specimen/Montserrat');
+
+:root {
+  --color-bg: #101010;
+  --color-light: #ffffff;
+  --color-accent: #5ecef7; /* verde neón */
+  --color-button: #2eff7d;
+  
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', Negrita 700;
+  background-color: var(--color-bg);
+  color: var(--color-light);
+  line-height: 1.6;
+}
+
+.header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo {
+  font-size: 3rem;
+  margin: 0;
+  color: var(--color-accent);
+  text-shadow: 0 0 10px var(--color-accent);
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #ccc;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.hero-content {
+  flex: 1 1 400px;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: var(--color-accent);
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 12px 30px;
+  font-size: 1rem;
+  color: var(--color-bg);
+  background-color: var(--color-button);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-button-hover);
+}
+
+.hero-image {
+  flex: 1 1 300px;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature {
+  background: #1a1a1a;
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(46, 255, 125, 0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(46, 255, 125, 0.6);
+}
+
+.feature h3 {
+  margin-top: 0;
+  color: var(--color-accent);
+}
+
+.how-it-works {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.how-it-works h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--color-accent);
+}
+
+.how-it-works ol {
+  list-style: decimal inside;
+}
+
+.how-it-works li {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-content h2 {
+    font-size: 2rem;
+  }
+}
